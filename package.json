@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "vis-network draws the theme's content graph; Hugo bundles it at build time.",
+  "scripts": {
+    "dev": "hugo server -D",
+    "build": "hugo --gc --minify"
+  },
+  "dependencies": {
+    "vis-network": "^9.1.9"
+  }
+}
