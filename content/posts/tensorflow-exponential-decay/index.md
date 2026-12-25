@@ -1,8 +1,8 @@
 ---
-title: "Note on what do to verify tensorflow function exponential decay"
+title: "Watching a Learning Rate Decay"
 date: 2017-03-11
 categories: ["tensorflow"]
-summary: "This show a basic structure of a tensorflow program"
+summary: "I wrote a tiny TensorFlow program just to plot exponential_decay. It taught me about placeholders, eval() and how small a TensorFlow program can be."
 aliases: ["/2017/03/11/Verifying-tensorflow-exponential-decay/"]
 ---
 

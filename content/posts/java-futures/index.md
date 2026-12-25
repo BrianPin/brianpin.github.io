@@ -1,8 +1,8 @@
 ---
-title: "Some notes about Java concurrent structure and Future<T> objects"
+title: "Java's Future Is a Restaurant Buzzer"
 date: 2017-03-05
 categories: ["java", "concurrency"]
-summary: "I am afraid a lot of newbies feel hard to understand what the Future<T> means. So here we are"
+summary: "You order, you get a buzzer right away, and the food comes later. That's a Future in Java, explained by a C++ programmer learning Netty."
 aliases: ["/2017/03/05/java-learning-notes/"]
 ---
 

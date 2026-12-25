@@ -1,8 +1,8 @@
 ---
-title: "Tensorflow Mechanics 101 Learning Notes"
+title: "TensorFlow 101: Build the Graph, Then Let It Flow"
 date: 2016-11-02
 categories: ["deep learning", "tensorflow"]
-summary: "More Tensorflow explorations in multilayer neural network"
+summary: "A walk through TensorFlow's handwritten digit tutorial. First define every operation in a graph, then run it in a session: forward pass, loss, gradient step, repeat."
 toc: true
 aliases: ["/2016/11/02/tensorflow-mechanics101-learning/"]
 ---

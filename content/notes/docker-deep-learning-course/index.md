@@ -1,8 +1,8 @@
 ---
-title: "Docker Installation For Deep Learning Course"
+title: "Before Deep Learning, There Was Docker"
 date: 2016-03-05
 categories: ["deep learning", "docker"]
-summary: "Analysing how to use docker to install needed software for learning Tensorflow"
+summary: "Setting up Docker was my first hurdle in Udacity's deep learning course. What each part of the docker run command does, how to mount a local folder, and how to open a shell inside a container."
 toc: true
 aliases: ["/2016/03/05/docker-note-for-udacity-deep-learning-course/"]
 ---

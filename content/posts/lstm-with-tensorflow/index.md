@@ -1,7 +1,8 @@
 ---
-title: "Learning Notes on LSTM Using Tensorflow"
+title: "Feeding an LSTM, One Character at a Time"
 date: 2017-06-03
 categories: ["deep learning", "tensorflow"]
+summary: "How the Udacity LSTM assignment turns 100 million characters into training batches: evenly spaced cursors, one-hot vectors, and unrolled steps fed into TensorFlow."
 aliases: ["/2017/06/03/Udacity-course-LSTM-assignment/"]
 ---
 

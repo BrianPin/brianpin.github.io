@@ -1,7 +1,8 @@
 ---
-title: "Doing Bissect in Java collections and arrays"
+title: "Tricking Java's Binary Search Into a Bisect"
 date: 2021-04-11
 categories: ["java", "algorithms"]
+summary: "When a list has duplicates, Java's binarySearch doesn't promise which match you get. A comparator that never returns 0 makes it find the leftmost one, or the spot where your value should go."
 aliases: ["/2021/04/11/Java-bisect-in-binarySearch/"]
 ---
 

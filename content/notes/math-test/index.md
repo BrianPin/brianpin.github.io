@@ -1,8 +1,8 @@
 ---
-title: "Test mathjax"
+title: "Does My Blog Speak Math?"
 date: 2016-07-15
 categories: ["blog"]
-summary: "Testing mathjax integration with my blog"
+summary: "A page of equations to check that math shows up properly on this blog, plus a few handy references."
 math: true
 aliases: ["/2016/07/15/initial-mathjax-test/"]
 ---
