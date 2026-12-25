@@ -7,11 +7,11 @@ toc: true
 aliases: ["/2016/11/02/tensorflow-mechanics101-learning/"]
 ---
 
-### What we are doing
+# What we are doing
 
 Use Tensorflow to build a 2-layer neural network and training classification models to recognize digits from 1 to 10
 
-### Training Flow Overview
+# Training Flow Overview
 
 1. find out "tensorflow/examples/tutorials/mnist/fully_connected_feed.py"
 2. find out "tensorflow/examples/tutorials/mnist/mnist.py"
@@ -20,7 +20,7 @@ Use Tensorflow to build a 2-layer neural network and training classification mod
 5. Training is done use 'Stochastic Gradient Descent'
 6. The key-point in Tensorflow is: we need to define every tensor operation only then we can construct the graph using the defined tensor operation and running the session.
 
-#### Training One-Iteration In Short
+## Training One-Iteration In Short
 
 ```python
 # Part 1. forward tensor
@@ -38,7 +38,7 @@ train_op = optimizer.minimize(loss)
 ```
 The above is a unit-step for training. Each training iteration will run through the above 3 parts in order
 
-#### Training Overall Flow In Short
+## Training Overall Flow In Short
 
 ```python
 # Part 1. setting tensors operation for the graph
@@ -64,7 +64,7 @@ with tf.Graph().as_default():
 
 The above is a smapshot of the whole training flow. I felt it is a little bit confusing as to all these tensor operations. Are they actual multi-dimensional vectors? Or are they actually function objects that can be called during the graph running session?
 
-### API Notes
+# API Notes
 
 1. tf.name_scope
 2. tf.truncated_normal
@@ -83,5 +83,5 @@ The above is a smapshot of the whole training flow. I felt it is a little bit co
  * _meaning_: Returns an Op that initializes all variables
 
 
-### References
+# References
 <a href="https://www.tensorflow.org/versions/r0.10/tutorials/mnist/tf/index.html" target="_blank">Tensorflow doc</a>
