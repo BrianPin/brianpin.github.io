@@ -20,13 +20,13 @@ I here now provide a solution.
 
 ```java
         Comparator<Integer> bisectComparator = (l, r) -> {
-            if (l == r)
+            if (l.equals(r)) // not ==, which compares references for Integer objects
                 return 1; // note that we have to return a positive number so to let the search go left
             return l - r;
         };
 ```
 
-In the above comparator, when we found the element, i.e. the case when l == r, we didnt return 0;
+In the above comparator, when we found the element, i.e. the case when l equals r, we didnt return 0;
 Instead we return a positive integer to let the search continue.
 
 ```java

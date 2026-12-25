@@ -49,7 +49,7 @@ Since all the training procedures are similar, I just reversed the label and bat
 
 #### About tf.truncated_normal and tf.random_normal
 1. In truncated_normal, we provide a standard deviation
-2. All the values generated from truncated_normal are within the standard deviation
+2. All the values generated from truncated_normal are within two standard deviations of the mean
 3. tf.random_normal does not have this feature
 4. Using the truncated_normal is to prevent the model parameters overflow from training
 5. [Andrej Karpathy's blog about backpropagation](https://medium.com/@karpathy/yes-you-should-understand-backprop-e2f06eab496b#.pzsn13f2q)
