@@ -1,8 +1,8 @@
 ---
-title: "Numpy functions used in the course"
+title: "A NumPy Cheat Sheet From My First Deep Learning Course"
 date: 2016-07-02
 categories: ["machine learning", "python"]
-summary: "Note down functions used in Tensorflow that I first met in the udacity course"
+summary: "Short snippets for preparing image data: load, normalize, slice, save with pickle, and two ways to shuffle."
 aliases: ["/2016/07/02/udacity-course-work-note/"]
 ---
 

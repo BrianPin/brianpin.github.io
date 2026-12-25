@@ -1,4 +1,4 @@
-{{/* Based on themes/til/layouts/_default/single.html, adding reading time, a table of contents and comments. */}}
+{{/* Based on themes/til/layouts/_default/single.html, adding reading time, a TL;DR, a table of contents and comments. */}}
 {{ define "main" }}
   <article class="main">
     <header>
@@ -21,6 +21,10 @@
         </figure>
       {{- end }}
     </header>
+
+    {{- with .Params.summary }}
+      <p class="tldr"><strong>TL;DR</strong> {{ . }}</p>
+    {{- end }}
 
     {{- if .Params.toc }}
       <details class="toc">

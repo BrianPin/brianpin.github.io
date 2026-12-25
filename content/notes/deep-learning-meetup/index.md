@@ -1,8 +1,8 @@
 ---
-title: "Summarizing Meet-up chat about deep learning with Alex Chuang"
+title: "Deep Learning Courses From a Meet-up Chat"
 date: 2017-03-11
 categories: ["deep learning"]
-summary: "Courses are taken on National Taiwan University"
+summary: "Links from a chat with Alex Chuang: two 2017 courses from National Taiwan University, one on deep learning and one on chatbots, plus course notes."
 aliases: ["/2017/03/11/Alex-Meeting-Notes/"]
 ---
 

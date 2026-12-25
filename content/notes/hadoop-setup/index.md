@@ -1,8 +1,8 @@
 ---
-title: "Learning The Setup of Hadoop Cluster and Maybe Spark"
+title: "Two Machines and a Hadoop Dream"
 date: 2017-03-08
 categories: ["big data"]
-summary: "Quite exciting to go through setting up a cluser by myself."
+summary: "My plan for building a two-machine Hadoop cluster from scratch: the first install steps and the docs I was following. I hadn't tried the cluster configuration yet."
 aliases: ["/2017/03/08/learning-setup-hadoop/"]
 ---
 

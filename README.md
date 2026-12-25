@@ -19,7 +19,7 @@ Put images next to `index.md`. Remove `draft: true` when a page is ready to publ
 | Front matter | Effect |
 |---|---|
 | `categories: ["java"]` | Groups related pages |
-| `summary: "..."` | Text shown in lists |
+| `summary: "..."` | TL;DR box on the page, and the text shown in lists |
 | `math: true` | Renders `$...$` and `$$...$$` |
 | `toc: true` | Adds a table of contents |
 | `comments: false` | Hides the comment box |

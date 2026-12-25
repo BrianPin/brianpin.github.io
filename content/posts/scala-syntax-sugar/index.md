@@ -1,8 +1,8 @@
 ---
-title: "Syntax sugar and anonymous functions in Scala"
+title: "Scala Sugar: What the Compiler Really Sees"
 date: 2019-11-02
 categories: ["scala"]
-summary: "Learning Scala is a pertinent process, and I think building good knowledge about Syntax sugars and anonymous functions and know how these two things actually expand to what is really important"
+summary: "Scala's shortcuts make more sense once you know what they expand to. Covers apply, underscores, passing a Seq to varargs, and why pattern-matching functions sometimes confuse the compiler."
 toc: true
 aliases: ["/2019/11/02/Learning-Scala/"]
 ---

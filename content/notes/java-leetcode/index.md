@@ -1,8 +1,8 @@
 ---
-title: "Java, Leetcode and Problem solving"
+title: "Java Warm-Up: Sorting, Lists and Merging Intervals"
 date: 2017-06-01
 categories: ["java", "algorithms"]
-summary: "Learning Java and problem solving"
+summary: "Java basics I needed for LeetCode: comparators, creating lists and arrays, and how references behave. Then a full walkthrough of problem 57, Insert Interval."
 toc: true
 aliases: ["/2017/06/01/Java-leetcode-and-problem-solving/"]
 ---

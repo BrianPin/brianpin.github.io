@@ -1,8 +1,8 @@
 ---
-title: "Cross Entropy And Stochastic Gradient Descent"
+title: "Cross Entropy and SGD: A Software Engineer's Bridge to ML"
 date: 2016-10-09
 categories: ["machine learning"]
-summary: "Cross entropy plays a similar role in deep learning as well as square root error loss function"
+summary: "Cross entropy measures how far a model's predictions are from the real data. Stochastic gradient descent shrinks that gap by learning from each sample instead of waiting for the whole dataset."
 math: true
 toc: true
 aliases: ["/2016/10/09/learning-notes-cross-entropy-and-stochastic-gradient-descent/"]

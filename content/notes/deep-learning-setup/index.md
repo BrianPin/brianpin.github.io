@@ -1,8 +1,8 @@
 ---
-title: "A note on my deep learning setup"
+title: "My 2017 TensorFlow Setup for Mac and Linux"
 date: 2017-12-02
 categories: ["deep learning", "python"]
-summary: "Just a note about software stack setup"
+summary: "Step-by-step commands for installing Python 3, virtualenv, TensorFlow and Jupyter on macOS High Sierra and Linux."
 toc: true
 draft: true
 ---

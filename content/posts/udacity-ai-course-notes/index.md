@@ -1,8 +1,8 @@
 ---
-title: "Notes on Artificial Intelligence course of Udacity"
+title: "From Word Vectors to LSTMs: My Udacity Notes"
 date: 2017-01-13
 categories: ["deep learning", "tensorflow"]
-summary: "Learning the word2vec theories and related Tensorflow apis"
+summary: "Course notes on preparing text in Python, training word2vec with skip-gram and CBOW, and why LSTMs help when gradients vanish. Includes an LSTM cell in TensorFlow."
 toc: true
 aliases: ["/2017/01/13/udacity-DeepLearning-course-notes/"]
 ---

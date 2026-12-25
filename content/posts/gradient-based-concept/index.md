@@ -1,7 +1,8 @@
 ---
-title: "How to learn gradient based concept"
+title: "Gradient Descent Without a Neural Network"
 date: 2025-06-07
 categories: ["machine learning", "python"]
+summary: "A job interview question: find the point with the smallest total distance to a set of points on a plane. I let PyTorch's SGD optimizer walk there, no neural network needed, and plotted every step."
 math: true
 aliases: ["/2025/06/07/How_to_learn_gradient_based_concept/"]
 ---

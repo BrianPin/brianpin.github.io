@@ -1,8 +1,8 @@
 ---
-title: "Implementing a concurrent msg queue in Java"
+title: "Wait Your Turn: Building a Bounded Queue in Java"
 date: 2017-05-27
 categories: ["java", "concurrency"]
-summary: "Learning Java 8, concurrent utilities"
+summary: "A fixed-size, thread-safe queue in Java 8, built with one lock and two conditions. Writers wait when it's full, readers wait when it's empty, and the index handling is where bugs like to hide."
 aliases: ["/2017/05/27/bounded-concurrent-msg-queue-in-java/"]
 ---
 
