@@ -9,7 +9,7 @@ aliases: ["/2019/11/02/Learning-Scala/"]
 
 # Common expansions of syntax sugars and anonymous functions
 
-### Constructors and Functions as a first class citizen
+## Constructors and Functions as a first class citizen
 We know scala is a functional programming language, and it is designed by mathematician. According to wiki, *Apply* is applying a function to its arguments.
 In Java, you would commonly  expect:
 ```java
@@ -29,7 +29,7 @@ object Tree {
 * Quote from the above link:
 > `apply` serves the purpose of closing the gap between Object-Oriented and Functional paradigms in Scala
 
-### How to use underscores
+## How to use underscores
 
 ```scala
 // ERROR: missing parameter type for expanded function
@@ -48,7 +48,7 @@ it annoys the compiler because compiler does not know the type of `_`
 > The placeholder syntax for anonymous functions replaces `the smallest` possible containing expression with a function.
 
 
-### Pass Seq or List to vararg functions
+## Pass Seq or List to vararg functions
 
 There is a very example of when we need the varargs instead of Seq. A container is holding a type `A`, and its members are expecting type A as well:
 ```scala
@@ -64,12 +64,12 @@ The compiler will pass `A` instead of `Seq[A]` to the function
 
 * [reference stackoverflow](https://stackoverflow.com/questions/1832061/scala-pass-seq-to-var-args-functions)
 
-### Good online Scala material
+## Good online Scala material
 
 * [Scala exercise](https://www.scala-exercises.org/fp_in_scala/functional_data_structures)
 * [For the book fpinscala, amazingly it has a scala exercise](https://www.scala-exercises.org/fp_in_scala/functional_data_structures)
 
-### Pattern matching
+## Pattern matching
 
 In Scala, pattern matching is a function too. The compiler will create anonymous function for us. The compiler needs to be able to tell the type of the arguments in the function.
 

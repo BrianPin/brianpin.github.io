@@ -6,7 +6,7 @@ summary: "How the Udacity LSTM assignment turns 100 million characters into trai
 aliases: ["/2017/06/03/Udacity-course-LSTM-assignment/"]
 ---
 
-### Preparation
+# Preparation
 
 - Data source
   - Data is text8.zip downloaded from Mattmahoney.net
@@ -40,7 +40,7 @@ aliases: ["/2017/06/03/Udacity-course-LSTM-assignment/"]
     - The batch is a tensor with shape to be (batch_size, vocabulary_size) i.e (64, 26+1)
 
 
-### Training Procedure
+# Training Procedure
 - Aribtrarily defined training steps to be 7001 by course teacher
 - For each step, the training code fetch a number of unrolling batches to the graph. This is because LSTM's RNN nature. It needs to keep previous chars for calculation
 - For example, in one of the training steps, we fed the graph with a list of length **num_unrolling+1**
