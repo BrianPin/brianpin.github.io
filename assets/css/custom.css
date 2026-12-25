@@ -1,4 +1,6 @@
+/* Text and spacing are sized in rem, so this scales the whole site by 25%. */
 html {
+  font-size: 125%;
   scroll-behavior: smooth;
 }
 
@@ -59,4 +61,32 @@ html {
   border-left: 4px solid #dc2626;
   border-radius: 0.25rem;
   background: #f8fafc;
+}
+
+/* Wrap long words and scroll wide tables instead of the whole page. */
+main {
+  overflow-wrap: break-word;
+}
+
+main table {
+  display: block;
+  overflow-x: auto;
+}
+
+/* Phones: keep the header and lists within the screen. */
+@media (max-width: 640px) {
+  .container > header {
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+  }
+
+  main li > article.flex-row {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  main li > article .truncate {
+    white-space: normal;
+  }
 }
