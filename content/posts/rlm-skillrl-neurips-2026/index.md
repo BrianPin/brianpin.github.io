@@ -1,5 +1,5 @@
 ---
-title: "NeurIPS 2026 之後：Recursive Language Models 與 SkillRL 的最新進展"
+title: "NeurIPS 2026 之後：Recursive Language Models 與 SkillRL 的最新進展 (Part 1)"
 date: 2026-12-25
 categories: ["machine learning", "llm"]
 summary: "RLM 與 SkillRL 兩篇論文在 NeurIPS 2026 亮相後，開源生態、基準測試數據與後續衍生研究的進展整理：RLM 以遞迴查詢處理 10M+ Token 輸入，SkillRL 則以技能庫演化搭配強化學習，在 ALFWorld、WebShop 與搜尋增強任務上超越強力基線。"
@@ -25,3 +25,7 @@ toc: true
   * **SFT 資料集與資料生成腳本** 也已於 2026 年中陸續公開。
 * **技術細節與數據更新**：最新 v2 實驗在 ALFWorld、WebShop 與 7 個搜尋增強任務上，表現超越強力基線 **15.3% 以上**。相較於儲存原始軌跡（Raw Trajectories），其 SkillBank 搭配 `Qwen3-Embedding-0.6B` 檢索機制，可達到 **10%–20% 的 Token 壓縮率**，甚至能讓 7B 參數規模的模型在特定基準上擊敗 GPT-4o。
 * **衍生與平行研究**：SkillRL 帶動了「技能演化 + 強化學習」的路線，近期已陸續出現多篇相關延伸研究，例如將技能庫改為圖結構演化的 **SkillGraph**、主打技能與策略共同演化的 **RSIPO**（*Recursive Self-Improving Policy Optimization*），以及專注於執行期記憶強化學習的 **MemRL**。
+
+---
+
+續篇：[Part 2：RLM 與 SkillRL 之外的 Agent 架構路線](/posts/rlm-skillrl-neurips-2026-part-2/)
