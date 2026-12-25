@@ -1,4 +1,4 @@
-{{/* Based on themes/til/layouts/_default/single.html, adding reading time and a table of contents. */}}
+{{/* Based on themes/til/layouts/_default/single.html, adding reading time, a table of contents and comments. */}}
 {{ define "main" }}
   <article class="main">
     <header>
@@ -33,6 +33,9 @@
   </article>
 
   {{- if in (slice "posts" "notes") .Section }}
+    {{- if ne .Params.comments false }}
+      {{ partial "comments.html" . }}
+    {{- end }}
     {{ partial "page/meta" . }}
   {{- end }}
 {{ end }}
