@@ -1,6 +1,6 @@
 baseURL = "https://brianpin.github.io/"
 languageCode = "en-us"
-title = "I do write blogs"
+title = "Pin the knowledge down"
 theme = "til"
 enableRobotsTXT = true
 titleCaseStyle = "firstupper"
