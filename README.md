@@ -22,6 +22,7 @@ Put images next to `index.md`. Remove `draft: true` when a page is ready to publ
 | `summary: "..."` | Text shown in lists |
 | `math: true` | Renders `$...$` and `$$...$$` |
 | `toc: true` | Adds a table of contents |
+| `comments: false` | Hides the comment box |
 
 Link pages with `{{< backlink "my-topic" "link text" >}}` to connect them in the content graph.
 

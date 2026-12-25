@@ -70,6 +70,13 @@ copyright = "Brian Pin"
     # Set to e.g. "by_sa" to publish your writing under a Creative Commons license.
     creativeCommonsLicense = "none"
 
+  # Comments on posts and notes. Remove this block to turn them off everywhere.
+  [params.giscus]
+    repo = "BrianPin/brianpin.github.io"
+    repoId = "MDEwOlJlcG9zaXRvcnkzNTM5NTgzNw=="
+    category = "Announcements"
+    categoryId = "DIC_kwDOAhwY_c4DOXDj"
+
   # Asks AI and Common Crawl bots not to crawl the site.
   [params.robotstxt]
     blockCC = true
