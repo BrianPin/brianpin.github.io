@@ -1,0 +1,85 @@
+baseURL = "https://brianpin.github.io/"
+languageCode = "en-us"
+title = "I do write blogs"
+theme = "til"
+enableRobotsTXT = true
+titleCaseStyle = "firstupper"
+copyright = "Brian Pin"
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html", "rss", "json"]
+  page = ["html"]
+
+# Keeps the feed at /rss.xml, where the old Jekyll site had it.
+[outputFormats.rss]
+  mediaType = "application/rss+xml"
+  baseName = "rss"
+
+[frontmatter]
+  lastmod = ["lastmod", "modified"]
+
+[menus]
+  [[menus.main]]
+    identifier = "about"
+    name = "About"
+    pageRef = "/about"
+    weight = 10
+
+  [[menus.main]]
+    identifier = "posts"
+    name = "Posts"
+    pageRef = "/posts"
+    weight = 20
+
+  [[menus.main]]
+    identifier = "notes"
+    name = "Notes"
+    pageRef = "/notes"
+    weight = 30
+
+[markup]
+  [markup.highlight]
+    noClasses = false
+
+  [markup.goldmark]
+    [markup.goldmark.parser]
+      [markup.goldmark.parser.attribute]
+        block = true
+    [markup.goldmark.renderer]
+      unsafe = true
+    # Leave math untouched by Markdown so KaTeX receives it as written.
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['\[', '\]'], ['$$', '$$']]
+        inline = [['\(', '\)'], ['$', '$']]
+
+  [markup.tableOfContents]
+    startLevel = 1
+    endLevel = 4
+    ordered = false
+
+[params]
+  description = "Brian's learning notes on machine learning, Java, Scala and problem solving."
+
+  [params.author]
+    name = "Brian Pin"
+
+  [params.footer]
+    # Set to e.g. "by_sa" to publish your writing under a Creative Commons license.
+    creativeCommonsLicense = "none"
+
+  # Asks AI and Common Crawl bots not to crawl the site.
+  [params.robotstxt]
+    blockCC = true
+    blockAI = true
+
+[privacy]
+  [privacy.youtube]
+    privacyEnhanced = true
+  [privacy.vimeo]
+    simple = true
+  [privacy.twitter]
+    enableDNT = true
+    simple = true

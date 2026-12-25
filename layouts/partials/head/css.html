@@ -1,0 +1,6 @@
+{{/* Theme stylesheet, then our own additions. */}}
+{{- range slice "css/index.css" "css/custom.css" }}
+  {{- with resources.Get . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" />
+  {{- end }}
+{{- end }}

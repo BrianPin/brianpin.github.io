@@ -1,0 +1,53 @@
+# Builds the site with Hugo and publishes it to GitHub Pages.
+# Requires Settings > Pages > Source: "GitHub Actions".
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: 0.138.0
+  HUGO_SHA256: b72cccaba0282f0d4a41ebeed71342792d24b2a634a35831dbce99c0689ea53f
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/configure-pages@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Install Hugo
+        run: |
+          curl -sfLo "$RUNNER_TEMP/hugo.tar.gz" "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          echo "${HUGO_SHA256}  $RUNNER_TEMP/hugo.tar.gz" | sha256sum -c
+          mkdir -p "$HOME/.local/hugo"
+          tar -C "$HOME/.local/hugo" -xzf "$RUNNER_TEMP/hugo.tar.gz"
+          echo "$HOME/.local/hugo" >> "$GITHUB_PATH"
+      - run: npm ci
+      - run: hugo --gc --minify
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

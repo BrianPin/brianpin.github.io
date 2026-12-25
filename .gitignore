@@ -1,10 +1,6 @@
-_site/*
-_theme_packages/*
-
-Thumbs.db
+node_modules/
+public/
+resources/
+.hugo_build.lock
 .DS_Store
-
-!.gitkeep
-
-.rbenv-version
-.rvmrc
+Thumbs.db
